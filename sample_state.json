@@ -1,0 +1,37 @@
+{
+  "positions_cm": {
+    "hero": [212, 876],
+    "engineer": [161, 630],
+    "infantry_3": [400, 900],
+    "infantry_4": [346, 678],
+    "aerial": [160, 1332],
+    "sentry": [398, 806]
+  },
+  "hp": {
+    "hero": 750,
+    "engineer": 1000,
+    "infantry_3": 500,
+    "infantry_4": 500,
+    "reserved": 0,
+    "sentry": 800
+  },
+  "bullet_allowance": {
+    "hero": 0,
+    "infantry_3": 0,
+    "infantry_4": 0,
+    "aerial": 750,
+    "sentry": 300
+  },
+  "coins_remaining": 0,
+  "coins_total": 0,
+  "occupancy_status_bits": 256,
+  "buffs": {
+    "hero": {"heal_pct": 0, "cooling": 80, "defense_pct": 0, "negative_defense_pct": 0, "attack_pct": 0},
+    "engineer": {"heal_pct": 0, "cooling": 0, "defense_pct": 0, "negative_defense_pct": 0, "attack_pct": 0},
+    "infantry_3": {"heal_pct": 0, "cooling": 0, "defense_pct": 0, "negative_defense_pct": 0, "attack_pct": 0},
+    "infantry_4": {"heal_pct": 0, "cooling": 95, "defense_pct": 0, "negative_defense_pct": 0, "attack_pct": 0},
+    "sentry": {"heal_pct": 0, "cooling": 70, "defense_pct": 0, "negative_defense_pct": 0, "attack_pct": 0}
+  },
+  "sentry_posture": 3
+}
+
