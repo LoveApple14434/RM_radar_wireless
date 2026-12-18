@@ -61,6 +61,16 @@ python3 -m venv .venv
 PlutoSDR 默认通过 `ip:192.168.2.1` 访问；USB 方式的 URI 可用
 `usb:1.8.5` 之类的形式，通过 `--uri` 指定。
 
+如果创建新环境后导入 `adi` 时报错
+`libiio version 1.x required, found version 0`，说明 pip 安装了
+`pylibiio 1.x`，而本机系统库是 libiio 0.x。执行：
+
+```bash
+.venv/bin/pip install --force-reinstall "pylibiio==0.25"
+```
+
+本目录的 `requirements.txt` 已加入 `pylibiio>=0.25,<1`，用于避免该问题。
+
 ## 使用：发射端
 
 模拟红方基座的信息波广播源（433.2 MHz，内容为蓝方信息）：
